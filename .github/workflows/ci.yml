@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Testes (100% offline, sem crates)
+        run: |
+          chmod +x bin/ara230
+          cargo test
+      - name: Demo, exemplo e gráfico byte a byte
+        run: |
+          ./bin/ara230 demo
+          ./bin/ara230 avaliar exemplo/negociacao-exemplo.json
+          ./bin/ara230 grafico /tmp/grafico-230.svg
+          diff assets/grafico.svg /tmp/grafico-230.svg
