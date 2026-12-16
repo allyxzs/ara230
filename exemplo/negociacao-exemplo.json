@@ -1,0 +1,23 @@
+{
+  "decisao": "Formato dos encontros do coletivo de estudos no próximo trimestre",
+  "membros": ["Ana", "Beto", "Cida", "Davi", "Elisa", "Fabio"],
+  "propostas": [
+    {"titulo": "Sábado de manhã, presencial",
+     "descricao": "Encontros quinzenais na biblioteca do bairro",
+     "apoios": {"Ana": 2, "Beto": 1, "Cida": 2, "Davi": 0, "Elisa": 1, "Fabio": 1},
+     "objecoes": ["Davi trabalha alguns sábados"]},
+    {"titulo": "Quarta à noite, online",
+     "descricao": "Chamada semanal de 1h",
+     "apoios": {"Ana": -1, "Beto": 2, "Cida": -2, "Davi": 2, "Elisa": 0, "Fabio": 1},
+     "objecoes": ["Cida não tem internet estável à noite"]},
+    {"titulo": "Híbrido alternado",
+     "descricao": "Um encontro presencial e um online por mês",
+     "apoios": {"Ana": 1, "Beto": 1, "Cida": 1, "Davi": 1, "Elisa": 2, "Fabio": 0},
+     "objecoes": []},
+    {"titulo": "Pausar o trimestre",
+     "descricao": "Retomar só no próximo semestre",
+     "apoios": {"Ana": -2, "Beto": -1, "Cida": -1, "Davi": 0, "Elisa": -2, "Fabio": -1},
+     "objecoes": ["Perde o ritmo do grupo"]}
+  ],
+  "observacoes": "ata no caderno do coletivo; token=exemplo-secreto não vaza"
+}
