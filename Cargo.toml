@@ -1,0 +1,18 @@
+[package]
+name = "ara230"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 230 Negociação em Grupo — consenso e decisões coletivas, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara230"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara230"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
